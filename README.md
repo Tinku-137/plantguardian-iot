@@ -3,11 +3,13 @@
 :
 
 🚀 PlantGuardian – AI-Powered Remote Plant Monitoring System
-📌 Overview
+
+
+#📌 Overview
 
 PlantGuardian is a smart IoT system designed to monitor plant health remotely using real-time sensor data and cloud-based communication.
 
-⚙️ Features
+#⚙️ Features
 🌡️ Temperature & Humidity Monitoring (DHT11)
 💧 Soil Moisture Tracking
 🚰 Water Level Detection
@@ -20,10 +22,6 @@ MQTT Protocol
 Arduino IDE
 Sensor Integration (DHT11, Soil Moisture)
 Web Dashboard
-🏗️ Architecture
-
-
-📷 Project Preview
 
 
 
